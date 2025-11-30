@@ -5,6 +5,11 @@
 #include "imgui.h"
 #include "global/Global.h"
 
+#ifndef WIN_NOEXCEPT
+#define WIN_NOEXCEPT noexcept
+#endif
+
+
 static HMODULE hModule;
 static DWORD (WINAPI* g_pXInputGetState)(_In_  DWORD dwUserIndex, _Out_ XINPUT_STATE* pState) WIN_NOEXCEPT;
 static DWORD (WINAPI* g_pXInputSetState)(_In_ DWORD dwUserIndex, _In_ XINPUT_VIBRATION* pVibration) WIN_NOEXCEPT;

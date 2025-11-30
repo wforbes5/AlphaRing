@@ -1,0 +1,4 @@
+{
+    "cmake.parseBuildDiagnostics": false,
+    "cmake.revealLog": "never"
+}
